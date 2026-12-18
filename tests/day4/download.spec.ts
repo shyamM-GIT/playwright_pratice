@@ -16,10 +16,7 @@ test.describe('File Upload',()=>{
         expect(filedownload.suggestedFilename()).toContain('sample.txt')
 
         const downloadPath='C:/Users/lenovo/OneDrive/Desktop/Shyam/Personal/sample.txt'
-        await filedownload.saveAs(downloadPath)
+        await filedownload.saveAs(downloadPath) 
         
-        
-
     })
-
 })
